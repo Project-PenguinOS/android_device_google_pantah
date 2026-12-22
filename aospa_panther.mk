@@ -21,6 +21,9 @@ TARGET_HAS_UDFPS := true
 # Inherit Penguin OS (AOSPA) configuration
 $(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
+# ViPER4Android
+$(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
+
 
 # Device identifier. This must come after all inclusions
 PRODUCT_BRAND := google
