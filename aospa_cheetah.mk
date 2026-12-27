@@ -18,6 +18,9 @@ TARGET_USES_BLUR := true
 # Under-display fingerprint: ship UDFPS icon and animation packs
 TARGET_HAS_UDFPS := true
 
+# Tensor has no Qualcomm services or vendor properties
+TARGET_DISABLE_QTI_HOOKS := true
+
 # Inherit Penguin OS (AOSPA) configuration
 $(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
