@@ -39,6 +39,7 @@ PRODUCT_GMS_CLIENTID_BASE := android-google
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=google/cheetah/cheetah:17/CP3A.261005.002.A1/16269273:user/release-keys \
+    AospaDevice=$(DEVICE_CODENAME) \
     DeviceProduct=$(DEVICE_CODENAME)
 
 # Penguin OS installs extras in /system; skip the GSI artifact path check
